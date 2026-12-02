@@ -23,6 +23,8 @@ We study the effects of targeted state investments in less-selective public univ
 
 ***Multidimensional Impacts of High School Teachers on Students*** (with Maria Knoth Humlum and Helena Skyt Nielsen)
 
+***State Appropriations for Higher Education and Migration*** (with Johnathan Conzelmann, Andrew Simon, and Bess von der Heydt)
+
 [appropriations]: ../files/targeted_state_investments.pdf
 [certainty]: https://www.aeaweb.org/articles?id=10.1257/aeri.20220094
 [jmp]: ../files/shwetha_raghuraman_jmp.pdf
